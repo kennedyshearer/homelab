@@ -8,12 +8,6 @@ spec:
   instances: 1
   imagePullPolicy: Always
 
-  bootstrap:
-    recovery:
-      source: origin
-      recoveryTarget:
-        backupID: "20261105T195419"
-
   plugins:
     - name: barman-cloud.cloudnative-pg.io
       enabled: true
@@ -21,14 +15,6 @@ spec:
       parameters:
         barmanObjectName: s3-store-db
         serverName: n8n-postgres-cluster-migrated
-
-  externalClusters:
-    - name: origin
-      plugin:
-        name: barman-cloud.cloudnative-pg.io
-        parameters:
-          barmanObjectName: s3-store-db
-          serverName: n8n-postgres-restore
 
   storage:
     storageClass: longhorn-postgres
