@@ -6,7 +6,6 @@ resources:
   - storage.yaml
   - service.yaml
   - configmap.yaml
-  - n8n-restore-test.yaml
   - postgres-cluster.yaml
   - postgres-secret.yaml
   - objectstore.yaml
