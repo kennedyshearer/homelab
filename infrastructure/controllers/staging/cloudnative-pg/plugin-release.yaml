@@ -8,7 +8,7 @@ spec:
   chart:
     spec:
       chart: plugin-barman-cloud
-      version: "0.x"
+      version: "0.9.0"
       sourceRef:
         kind: HelmRepository
         name: cnpg-charts
@@ -17,7 +17,3 @@ spec:
       retries: 3
   values:
     namespaceOverride: cnpg-system
-    image:
-      tag: "v0.15.1"
-    sidecarImage:
-      tag: "v0.15.1"
