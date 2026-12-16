@@ -6,3 +6,26 @@
     ]
   }
 }
+
+
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "kubernetes": {
+    "managerFilePatterns": [
+      "/\\.ya?ml$/"
+    ]
+  },
+  "flux": {
+    "managerFilePatterns": [
+      "/\\.ya?ml$/"
+    ]
+  },
+  "packageRules": [
+    {
+      "description": "Require manual approval for Flux dependency updates",
+      "matchManagers": ["flux"],
+      "automerge": false
+    }
+  ]
+}
+
