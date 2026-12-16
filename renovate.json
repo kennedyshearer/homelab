@@ -1,16 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "kubernetes": {
-    "fileMatch": [
-      "\\.yaml$"
-    ]
-  }
-}
-
-
-{
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "kubernetes": {
     "managerFilePatterns": [
       "/\\.ya?ml$/"
     ]
