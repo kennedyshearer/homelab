@@ -51,11 +51,6 @@ spec:
       enabled: true
       create: false
       claimName: forgejo-data
-      size: 20Gi
-      storageClass: longhorn
-      labels:
-        recurring-job.longhorn.io/source: enabled
-        recurring-job-group.longhorn.io/backup: enabled
 
     service:
       http:
