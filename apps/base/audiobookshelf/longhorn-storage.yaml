@@ -19,6 +19,7 @@ kind: PersistentVolumeClaim
 metadata:
   name: audiobookshelf-metadata-longhorn
   labels:
+    recurring-job.longhorn.io/source: enabled
     recurring-job-group.longhorn.io/backup: enabled
 spec:
   accessModes:
@@ -34,6 +35,7 @@ kind: PersistentVolumeClaim
 metadata:
   name: audiobookshelf-audiobooks-longhorn
   labels:
+    recurring-job.longhorn.io/source: enabled
     recurring-job-group.longhorn.io/backup: enabled
 spec:
   accessModes:
