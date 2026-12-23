@@ -3,6 +3,7 @@ kind: PersistentVolumeClaim
 metadata:
   name: linkding-data-pvc-longhorn
   labels:
+    recurring-job.longhorn.io/source: enabled
     recurring-job-group.longhorn.io/backup: enabled
 spec:
   accessModes:

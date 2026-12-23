@@ -4,6 +4,7 @@ metadata:
   name: pgadmin-data
   namespace: pgadmin
   labels:
+    recurring-job.longhorn.io/source: enabled
     recurring-job-group.longhorn.io/backup: enabled
 spec:
   accessModes:
